@@ -1,0 +1,7 @@
+{
+  "name": "msg-actions",
+  "version": "1.1.0",
+  "description": "每轮 AI 回复末尾提供「复制 / 分叉」按钮：复制本轮回复，或从所选那一轮分叉出独立新会话。",
+  "author": { "name": "mysoloai" },
+  "types": "./types/index.d.ts"
+}
