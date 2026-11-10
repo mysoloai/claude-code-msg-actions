@@ -75,6 +75,16 @@ async function forkFromTurn($: EngineInterface, turnId: string): Promise<'forked
     }
   }
 
+  // 定位脚本明确报告「目标不在活动链」：可解释的失败，不能回退到猜测位置
+  if (located.exitCode === 2) {
+    const reason = (located.stderr || '').trim()
+    throw new Error(
+      reason.includes('OFF_CHAIN')
+        ? '这一轮不在当前会话的活动链上（可能已被 rewind/编辑），请从当前活动链上的消息分叉'
+        : reason.slice(0, 200) || '定位会话轮次失败（退出码 2）',
+    )
+  }
+
   // ② 回退：用本地记录里的 answer 文本在会话消息里定位
   if (!(usersUpTo >= 0 && userCount >= 0)) {
     const record = (await read($, recent)).find(turn => turn.turnId === turnId)
