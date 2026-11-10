@@ -1,0 +1,61 @@
+msg-actions/tools/locate_turn.py
+  3218265a1a7169de 2,4,6-15,21,23-25,28-33,38-40,43,47-50,53-59,61-71,73-74
+msg-actions/.claude-plugin/plugin.json
+  3218265a1a7169de 3
+scripts/regression.sh
+  3218265a1a7169de 1-10
+tests/test_locate_turn.py
+  3218265a1a7169de 1-102
+.gitignore
+  3218265a1a7169de 5
+msg-actions/hooks/register.tsx
+  3218265a1a7169de 78-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "bbef44cdf124178ccf735fcf9a25d47a65718bb5",
+  "prompts": {
+    "3218265a1a7169de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "85ee3626-e161-4ba8-91e0-e3c52ff34981",
+        "model": "deepseek-flash"
+      },
+      "human_author": "mysoloai",
+      "messages": [],
+      "total_additions": 178,
+      "total_deletions": 64,
+      "accepted_lines": 178,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "scripts/regression.sh": {
+          "additions": 10,
+          "accepted_lines": 10
+        },
+        "msg-actions/.claude-plugin/plugin.json": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "tests/test_locate_turn.py": {
+          "additions": 102,
+          "accepted_lines": 102
+        },
+        ".gitignore": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "msg-actions/tools/locate_turn.py": {
+          "additions": 54,
+          "deletions": 63,
+          "accepted_lines": 54
+        },
+        "msg-actions/hooks/register.tsx": {
+          "additions": 10,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}
