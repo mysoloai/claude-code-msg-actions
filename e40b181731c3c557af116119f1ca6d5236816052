@@ -1,0 +1,30 @@
+README.md
+  86e9f208f57cfa26 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.9",
+  "base_commit_sha": "e40b181731c3c557af116119f1ca6d5236816052",
+  "prompts": {
+    "86e9f208f57cfa26": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "updates",
+        "model": "unknown"
+      },
+      "human_author": "mysoloai",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "README.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        }
+      }
+    }
+  }
+}
