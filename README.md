@@ -30,4 +30,4 @@ bash install.sh
 
 ## 许可证
 
-[MIT](LICENSE)
+[PolyForm Noncommercial 1.0.0](LICENSE)。可以自用、修改和再分发，不能用于商业用途。
